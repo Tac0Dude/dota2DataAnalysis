@@ -1,0 +1,13 @@
+# Dataset — à télécharger depuis Kaggle
+*.csv
+*.json
+
+# Environnement virtuel
+.venv/
+
+# Outputs générés
+*.png
+results.pdf
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
