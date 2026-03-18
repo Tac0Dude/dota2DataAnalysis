@@ -96,8 +96,3 @@ jupyter notebook churn_losing_streaks.ipynb
 
 ---
 
-## Références
-
-- Herbrich, R., Minka, T., & Graepel, T. (2007). *TrueSkill™: A Bayesian Skill Rating System*. NIPS.
-- Chen, P.-A., Hong, L., & Fang, C. (2017). *EOMM: An Engagement Optimized Matchmaking Framework*. WWW.
-- Kang, S. et al. (2024). *Predicting Player Churn in Online Games*. IEEE TGCS.
